@@ -38,6 +38,8 @@ A V1 contará com 2 AGs e duas funções de Fitness distintas:
 
 2. Todos os professores disponíveis estão alocados = +100
 
+4. A carga horária dos professores não ultrapassa o limite = +100
+
 ### PseudoCode
 
     1 Extrair do dump do banco ID dos professores, competências e regime
@@ -59,5 +61,15 @@ Matérias:
 3. DW2 - 4h
 
 4. TOP - 4h
+
+Professores:
+
+1. Nelson (SEG, DW2) - 8h
+
+2. Luciana (PI2, TOP) - 8h 
+
+3. Mario (PI2, TOP) - 12h
+
+4. Henrique (DW2) - 4h
 
 
