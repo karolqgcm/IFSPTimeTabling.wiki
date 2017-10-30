@@ -16,21 +16,19 @@ A V1 contará com 2 AGs e duas funções de Fitness distintas:
 
 1. Genes - Sub-elementos da array [(NomeProfessor,Materia),(NomeProfessor,Materia)]
 
-2. Indivíduo - Array [(NomeProfessor,Materia),(NomeProfessor,Materia)], que será referida como IND1
+2. Indivíduo - Array [(NomeProfessor,Materia),(NomeProfessor,Materia), fit], que será referida como IND1
 
 * Fitness 1 (FIT1):
 
-1. Professor dá aula daquela competência (comparar com o FPA) = + 100
+1. Professor dá aula daquela competência (comparar com o FPA) = + 10
 
 2. As duas aulas são no mesmo dia = +10
-
-3. A carga horária da aula é completada = +50
 
 * AG2:
 
 1. Genes - IND1, que representa cada dia da semana.
 
-2. Indivíduo - Array [IND1, IND1, IND1, IND1, IND1], referida como IND2. 
+2. Indivíduo - Array [(IND1, IND1, IND1, IND1, IND1), fit], referida como IND2. 
 
 * Fitness 2 (FIT2):
 
@@ -40,19 +38,52 @@ A V1 contará com 2 AGs e duas funções de Fitness distintas:
 
 4. A carga horária dos professores não ultrapassa o limite = +100
 
-### PseudoCode
+3. A carga horária da aula é completada = +50
+
+## PseudoCode
 
     1 Extrair do dump do banco ID dos professores, competências e regime
     2 Inserir em listas
-    3 GA1
+    3 AG1
     4 FIT1 
-    5 GA2
+    5 AG2
     6 FIT2
 
-### EXEMPLO 1
+## AG1
+
+### Criar população
+
+    1 x[numeroDeIndividuos] = {}
+    2 de 0 até len(x) faça:
+    3    ind[2] = {}
+    4    de 0 até 2 faça:
+    5        p = escolha 1 da lista de professores
+    6        d = escolha 1 da lista das disciplinas
+    7        gene = {p, d}
+    8        ind.push(gene)
+    9    x.push(ind)
+    
+### Crossover
+
+### Mutação
+
+### FIT1
+
+    1 PARA CADA individuo EM populacao FACA:
+    2     PARA CADA gene EM individuo FACA:
+    3         PARA CADA displina EM dicionarioProfessores(gene.professor) FACA:
+    4             SE gene.disciplina == dicionarioProfessores(gene.professor):
+    5                 individo.fit += 10
+    6     SE gene[0].disciplina == gene[1].disciplina FACA:
+    7                 individo.fit += 10
+    
+    
+## EXEMPLO 1
 
 Turma: ADS 6sem
 Matérias:
+
+Sigla       Carga Horaria
 
 1. PI2 - 8h
 
@@ -63,6 +94,8 @@ Matérias:
 4. TOP - 4h
 
 Professores:
+ 
+Nome           Disciplinas    horas disponíveis 
 
 1. Nelson (SEG, DW2) - 8h
 
