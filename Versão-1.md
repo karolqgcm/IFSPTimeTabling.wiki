@@ -53,8 +53,8 @@ A V1 contará com 2 AGs e duas funções de Fitness distintas:
 
 ### Criar população
 
-    1 x[numeroDeIndividuos] = {}
-    2 de 0 até len(x) faça:
+    1 populacao = {}
+    2 de 0 até len(populacao) faça:
     3    ind[2] = {}
     4    de 0 até 2 faça:
     5        p = escolha 1 da lista de professores
@@ -65,7 +65,25 @@ A V1 contará com 2 AGs e duas funções de Fitness distintas:
     
 ### Crossover
 
+    1 mae = escolha 1 individuo da populacao
+    2 pai = escolha 1 individuo da populacao
+    3 SE mae != pai FACA:
+    4     filho = {mae.gene[0], pai.gene[1], 0}
+    5     populacao.push(filho)
+
 ### Mutação
+    1 escolha 1 individuo da populacao
+    2 p = escolha 1 da lista de professores
+    3 d = escolha 1 da lista das disciplinas
+    4 individuo.gene[1] = (p,d)
+
+### Seleção
+    1 setar numero maximo de individuos numMax 
+    2 novaGeracao[numMax] = {}
+    3 sort população por fitness
+    4 FOR i=0 ATE numMax, i++:
+    5     novaGeracao.push(populacao(i))
+    6 populacao = novaGeracao
 
 ### FIT1
 
