@@ -143,54 +143,53 @@ Nome           Disciplinas    horas disponíveis
 
 * Número de gerações: 10
 
-DADOS DA GERAÇÃO #0
-Média de fitness3
-Máximo de fitness50
-Mínimo de fitness-20
-
-DADOS DA GERAÇÃO #1
-Média de fitness16
-Máximo de fitness100
-Mínimo de fitness0
-
-DADOS DA GERAÇÃO #2
-Média de fitness30
-Máximo de fitness130
-Mínimo de fitness0
-
-DADOS DA GERAÇÃO #3
-Média de fitness48
-Máximo de fitness145
-Mínimo de fitness15
-
-DADOS DA GERAÇÃO #4
-Média de fitness66
-Máximo de fitness160
-Mínimo de fitness30
-
-DADOS DA GERAÇÃO #5
-Média de fitness84
-Máximo de fitness200
-Mínimo de fitness45
-
-DADOS DA GERAÇÃO #6
-Média de fitness101
-Máximo de fitness250
-Mínimo de fitness45
-
-DADOS DA GERAÇÃO #7
-Média de fitness117
-Máximo de fitness300
-Mínimo de fitness45
-
-DADOS DA GERAÇÃO #8
-Média de fitness133
-Máximo de fitness350
-Mínimo de fitness50
-
-DADOS DA GERAÇÃO #9
-Média de fitness151
-Máximo de fitness400
-Mínimo de fitness60
-
-
+    DADOS DA GERAÇÃO #0
+    Média de fitness3
+    Máximo de fitness50
+    Mínimo de fitness-20
+    
+    DADOS DA GERAÇÃO #1
+    Média de fitness16
+    Máximo de fitness100
+    Mínimo de fitness0
+    
+    DADOS DA GERAÇÃO #2
+    Média de fitness30
+    Máximo de fitness130
+    Mínimo de fitness0
+    
+    DADOS DA GERAÇÃO #3
+    Média de fitness48
+    Máximo de fitness145
+    Mínimo de fitness15
+    
+    DADOS DA GERAÇÃO #4
+    Média de fitness66
+    Máximo de fitness160
+    Mínimo de fitness30
+    
+    DADOS DA GERAÇÃO #5
+    Média de fitness84
+    Máximo de fitness200
+    Mínimo de fitness45
+    
+    DADOS DA GERAÇÃO #6
+    Média de fitness101
+    Máximo de fitness250
+    Mínimo de fitness45
+    
+    DADOS DA GERAÇÃO #7
+    Média de fitness117
+    Máximo de fitness300
+    Mínimo de fitness45
+    
+    DADOS DA GERAÇÃO #8
+    Média de fitness133
+    Máximo de fitness350
+    Mínimo de fitness50
+    
+    DADOS DA GERAÇÃO #9
+    Média de fitness151
+    Máximo de fitness400
+    Mínimo de fitness60
+    
