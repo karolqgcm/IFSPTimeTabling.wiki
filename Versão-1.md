@@ -20,9 +20,13 @@ A V1 contará com 2 AGs e duas funções de Fitness distintas:
 
 * Fitness 1 (FIT1):
 
-1. Professor dá aula daquela competência (comparar com o FPA) = + 10
+1. Professor dá aula daquela competência (comparar com o FPA) = + 30
 
 2. As duas aulas são no mesmo dia = +10
+
+3. As duas aulas são do mesmo professor = +10
+
+4. As duas aulas são diferentes, mas dadas pelo mesmo professor, ou as duas aulas são iguais, dadas por diferentes professores = -20
 
 * AG2:
 
@@ -91,9 +95,15 @@ A V1 contará com 2 AGs e duas funções de Fitness distintas:
     2     PARA CADA gene EM individuo FACA:
     3         PARA CADA displina EM dicionarioProfessores(gene.professor) FACA:
     4             SE gene.disciplina == dicionarioProfessores(gene.professor):
-    5                 individo.fit += 10
+    5                 individo.fit += 40
     6     SE gene[0].disciplina == gene[1].disciplina FACA:
     7                 individo.fit += 10
+    8     SE gene[0].professor == gene[1].professor FACA:
+    9                 individo.fit += 10
+    10     SE gene[0].disciplina == gene[1].disciplina E gene[0].professor != gene[1].professor OU 
+          gene[0].disciplina != gene[1].disciplina E gene[0].professor == gene[1].professor FACA:
+    11                 individo.fit -= 30
+    
     
     
 ## EXEMPLO 1
