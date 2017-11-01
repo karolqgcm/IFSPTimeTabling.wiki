@@ -143,11 +143,15 @@ Nome           Disciplinas    horas disponíveis
 
 * Número de gerações: 10
 
-  
-    DADOS DA GERAÇÃO #0
-    Média de fitness3
-    Máximo de fitness50
-    Mínimo de fitness-20
+
+
+    DADOS DA GERAÇÃO #0 
+     
+     Média de fitness3 
+     
+     Máximo de fitness50 
+     
+     Mínimo de fitness-20 
     
     DADOS DA GERAÇÃO #1
     Média de fitness16
@@ -192,5 +196,5 @@ Nome           Disciplinas    horas disponíveis
     DADOS DA GERAÇÃO #9
     Média de fitness151
     Máximo de fitness400
-    Mínimo de fitness60
+     Mínimo de fitness60
     
