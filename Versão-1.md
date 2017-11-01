@@ -12,37 +12,29 @@ Do FPA, são necessárias as seguintes informações:
 
 A V1 contará com 2 AGs e duas funções de Fitness distintas:
 
-* AG1:
+| AG1 | |
+| ---- | ---------- |
+| Genes | Sub-elementos da array [(NomeProfessor,Materia),(NomeProfessor,Materia)]|
+| Indivíduo | Array [(NomeProfessor,Materia),(NomeProfessor,Materia), fit], que será referida como IND1|
 
-1. Genes - Sub-elementos da array [(NomeProfessor,Materia),(NomeProfessor,Materia)]
+| Fitness 1 (FIT1) | |
+| ---- | ---------- |
+| Professor dá aula daquela competência (comparar com o FPA) | + 30 |
+| As duas aulas são no mesmo dia | +10 |
+| As duas aulas são do mesmo professor | +10 |
+| As duas aulas são diferentes, mas dadas pelo mesmo professor, ou as duas aulas são iguais, dadas por diferentes professores | -20 |
 
-2. Indivíduo - Array [(NomeProfessor,Materia),(NomeProfessor,Materia), fit], que será referida como IND1
+| AG2 | |
+| ---- | ---------- |
+| Genes | IND1, que representa cada dia da semana |
+| Indivíduo | Array [(IND1, IND1, IND1, IND1, IND1), fit], referida como IND2. |
 
-* Fitness 1 (FIT1):
-
-1. Professor dá aula daquela competência (comparar com o FPA) = + 30
-
-2. As duas aulas são no mesmo dia = +10
-
-3. As duas aulas são do mesmo professor = +10
-
-4. As duas aulas são diferentes, mas dadas pelo mesmo professor, ou as duas aulas são iguais, dadas por diferentes professores = -20
-
-* AG2:
-
-1. Genes - IND1, que representa cada dia da semana.
-
-2. Indivíduo - Array [(IND1, IND1, IND1, IND1, IND1), fit], referida como IND2. 
-
-* Fitness 2 (FIT2):
-
-1. Todas as matérias da turma são oferecidas = +1000
-
-2. Todos os professores disponíveis estão alocados = +100
-
-4. A carga horária dos professores não ultrapassa o limite = +100
-
-3. A carga horária da aula é completada = +50
+| Fitness 2 (FIT2) |  |
+| ---- | ---------- |
+| Todas as matérias da turma são oferecidas | +1000 |
+| Todos os professores disponíveis estão alocados | +100 |
+| A carga horária dos professores não ultrapassa o limite | +100 |
+| A carga horária da aula é completada | +50 |
 
 ## PseudoCode
 
@@ -111,48 +103,40 @@ A V1 contará com 2 AGs e duas funções de Fitness distintas:
 Turma: ADS 6sem
 Matérias:
 
-Sigla       Carga Horaria
-
-1. PI2 - 8h
-
-2. SEG - 4h
-
-3. DW2 - 4h
-
-4. TOP - 4h
+| Sigla | Carga Horaria |
+| ------| ------------- |
+| PI2   | 8h            |
+| SEG   | 4h |
+| DW2 | 4h |
+| TOP | 4h |
 
 Professores:
  
-Nome           Disciplinas    horas disponíveis 
-
-1. Nelson (SEG, DW2) - 8h
-
-2. Luciana (PI2, TOP) - 8h 
-
-3. Mario (PI2, TOP) - 12h
-
-4. Henrique (DW2) - 4h
+| Nome | Disciplinas | Horas disponíveis |
+| ---- | ---------- | -------------- |
+| Nelson| SEG, DW2 | 8h |
+| Luciana | PI2, TOP | 8h | 
+| Mario | PI2, TOP | 12h |
+| Henrique | DW2 | 4h |
 
 ### Exemplo 1.1
 
-* Número de indivíduos da população inicial: 20
+Entradas
 
-* Número de cruzamentos: 10
+| Dado | Valor | 
+| ---- | ---------- |
+| Número de indivíduos da população inicial | 20 |
+| Número de cruzamentos | 10 |
+| Porcentagem de mutação | 10 |
+| Número de gerações | 10 |
 
-* Porcentagem de mutação: 10
-
-* Número de gerações: 10
+Resultados
 
 ```
-    dadasdsda
-
-    DADOS DA GERAÇÃO #0 
-     
-     Média de fitness3 
-     
-     Máximo de fitness50 
-     
-     Mínimo de fitness-20 
+    DADOS DA GERAÇÃO #0      
+    Média de fitness3      
+    Máximo de fitness50      
+    Mínimo de fitness-20 
     
     DADOS DA GERAÇÃO #1
     Média de fitness16
@@ -197,5 +181,5 @@ Nome           Disciplinas    horas disponíveis
     DADOS DA GERAÇÃO #9
     Média de fitness151
     Máximo de fitness400
-     Mínimo de fitness60
+    Mínimo de fitness60
 ```
