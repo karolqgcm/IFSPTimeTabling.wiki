@@ -143,6 +143,7 @@ Nome           Disciplinas    horas disponíveis
 
 * Número de gerações: 10
 
+  
     DADOS DA GERAÇÃO #0
     Média de fitness3
     Máximo de fitness50
