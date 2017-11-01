@@ -143,7 +143,8 @@ Nome           Disciplinas    horas disponíveis
 
 * Número de gerações: 10
 
-
+```
+    dadasdsda
 
     DADOS DA GERAÇÃO #0 
      
@@ -197,4 +198,4 @@ Nome           Disciplinas    horas disponíveis
     Média de fitness151
     Máximo de fitness400
      Mínimo de fitness60
-    
+```
