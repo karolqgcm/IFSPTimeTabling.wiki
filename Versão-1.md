@@ -183,3 +183,66 @@ Resultados
     Máximo de fitness400
     Mínimo de fitness60
 ```
+
+## AG2
+
+### Criar individuo
+
+```
+criarIndividuoAG2(populacaoAG1)
+ 
+    ARRAY: individuoAG2
+
+    DE 0 ATE 5 FACA:
+      ind = ESCOLHA ALEATORIO DE populacaoAG1
+      individuoAG2.adicione(ind)
+    RETORNE individuoAG2
+```
+
+### Criar população
+
+```
+criarPopulacaoAG2(numeroIndividuos, populacaoAG1)
+
+    ARRAY: populacaoAG2
+    INTEIRO: numeroIndividuos
+
+    DE 0 ATE numeroIndividuos FACA:
+      populacaoAG2.adicione(criarIndividuoAG2(populacaoAG1))
+    RETORNE populacaoAG2
+```
+### Crossover
+
+```
+crossOver(populacaoAG2)
+
+```
+
+### Mutação
+
+```
+mutacaoAG2(populacaoAG2,porcentagemMutacaoAG2)
+
+```
+
+### Seleção
+
+```
+selecaoAG2(numeroIndividuosAG2, populacaoAG2)
+
+```
+
+### FIT2
+
+```
+fitnessAG2(populacaoAG2)
+
+```
+
+
+### Criar AG2
+
+```
+criarAG2(populacaoAG2)
+
+```
