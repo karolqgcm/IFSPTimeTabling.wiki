@@ -214,14 +214,31 @@ criarPopulacaoAG2(numeroIndividuos, populacaoAG1)
 ### Crossover
 
 ```
-crossOver(populacaoAG2)
+crossOver(populacaoAG2, nCruzamentos)
+   
+    ARRAY: mae, pai, filho
+    INTEIRO: nCruzamentos
 
+    DE 0 ATE nCruzamentos FACA:
+      mae = ESCOLHA ALEATORIO DE populacaoAG2
+      pai = ESCOLHA ALEATORIO DE populacaoAG2
+      SE mae != pai FACA:
+        filho = [mae[0], mae[1], mae[2], pai[3], pai[4]]
+        populacaoAG2.adicione(filho)
+    RETORNE populacaoAG2
+   
 ```
 
 ### Mutação
 
 ```
-mutacaoAG2(populacaoAG2,porcentagemMutacaoAG2)
+mutacaoAG2(populacaoAG1,populacaoAG2,porcentagemMutacaoAG2)
+
+    ARRAY: individuo
+
+    SE int aleatorio <= porcentagemMutacaoAG2:
+      individuo[4] = ESCOLHA ALEATORIO DE populacaoAG1
+    RETORNE populacaoAG2
 
 ```
 
