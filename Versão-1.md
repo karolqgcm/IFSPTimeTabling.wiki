@@ -253,7 +253,11 @@ selecaoAG2(numeroIndividuosAG2, populacaoAG2)
 
 ```
 fitnessAG2(populacaoAG2)
+    ARRAY: individuo, disciplinas
 
+    PARA CADA individuo FACA: 
+      SE disciplinas ESTÁ CONTIDO EM individuo[sigla]:
+        individuo[fitness] +=1000
 ```
 
 
