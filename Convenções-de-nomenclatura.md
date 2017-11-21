@@ -1,0 +1,2 @@
+parteDoAlgoratigoAG#doAlgoratimo - fitnessAG2
+
